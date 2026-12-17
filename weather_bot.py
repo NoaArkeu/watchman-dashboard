@@ -9,10 +9,11 @@ random.shuffle(cities)
 def get_weather(city):
     try:
         # 使用 wttr.in 获取天气，?format=3 是简洁模式
-        res = requests.get(f"https://wttr.in/{city}?format=3")
+        res = requests.get(f"https://wttr.in/{city}?format=3", timeout=15)
+        res.raise_for_status()
         return res.text.strip()
-    except:
-        return "N/A"
+    except Exception:
+        return f"{city}: N/A"
 
 now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 content = f"# 🌍 Watchman Dashboard\n\n"
