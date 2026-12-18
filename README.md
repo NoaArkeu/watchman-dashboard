@@ -4,7 +4,7 @@
 
 Automated hourly weather monitor powered by GitHub Actions & Python.
 
-[![Hourly Update](https://github.com/NoaArkeu/watchman-dashboard/actions/workflows/update.yml/badge.svg)](https://github.com/NoaArkeu/watchman-dashboard/actions/workflows/update.yml) ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white) ![Last Update](https://img.shields.io/badge/Updated-2026--12--18%2001%3A57%20UTC-2ea44f?style=flat)
+[![Hourly Update](https://github.com/NoaArkeu/watchman-dashboard/actions/workflows/update.yml/badge.svg)](https://github.com/NoaArkeu/watchman-dashboard/actions/workflows/update.yml) ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white) ![Last Update](https://img.shields.io/badge/Updated-2026--12--18%2007%3A59%20UTC-2ea44f?style=flat)
 
 </div>
 
@@ -14,16 +14,16 @@ Automated hourly weather monitor powered by GitHub Actions & Python.
 
 | City | Condition | Temp | Feels Like | Humidity | Wind |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| 🇩🇪 **Berlin** | 🌫️ Mist | `5°C` (41°F) | `4°C` | 94% | 6 km/h |
-| 🇫🇷 **Paris** | 🌦️ Light drizzle | `9°C` (48°F) | `7°C` | 94% | 13 km/h |
-| 🇬🇧 **London** | ☀️ Clear | `9°C` (48°F) | `6°C` | 87% | 20 km/h |
-| 🇮🇹 **Rome** | 🌫️ Haze | `27°C` (80°F) | `30°C` | 83% | 6 km/h |
-| 🇵🇱 **Warsaw** | 🌫️ Smoky haze | `1°C` (33°F) | `-2°C` | 93% | 8 km/h |
+| 🇩🇪 **Berlin** | ☁️ Overcast | `3°C` (38°F) | `0°C` | 91% | 12 km/h |
+| 🇫🇷 **Paris** | 🌦️ Patchy rain nearby | `8°C` (47°F) | `6°C` | 92% | 14 km/h |
+| 🇬🇧 **London** | 🌦️ Moderate rain | `10°C` (50°F) | `7°C` | 94% | 22 km/h |
+| 🇮🇹 **Rome** | 🌫️ Haze | `26°C` (79°F) | `29°C` | 85% | 4 km/h |
+| 🇵🇱 **Warsaw** | 🌫️ Mist | `0°C` (32°F) | `-2°C` | 95% | 7 km/h |
 
 ---
 
 <div align="center">
 
-<sub>Last updated at <code>2026-12-18 01:57 UTC</code> · Built by <a href="https://github.com/NoaArkeu">NoaArkeu</a></sub>
+<sub>Last updated at <code>2026-12-18 07:59 UTC</code> · Built by <a href="https://github.com/NoaArkeu">NoaArkeu</a></sub>
 
 </div>
