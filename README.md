@@ -4,7 +4,7 @@
 
 Automated hourly weather monitor powered by GitHub Actions & Python.
 
-[![Hourly Update](https://github.com/NoaArkeu/watchman-dashboard/actions/workflows/update.yml/badge.svg)](https://github.com/NoaArkeu/watchman-dashboard/actions/workflows/update.yml) ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white) ![Last Update](https://img.shields.io/badge/Updated-2026--12--30%2015%3A58%20UTC-2ea44f?style=flat)
+[![Hourly Update](https://github.com/NoaArkeu/watchman-dashboard/actions/workflows/update.yml/badge.svg)](https://github.com/NoaArkeu/watchman-dashboard/actions/workflows/update.yml) ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white) ![Last Update](https://img.shields.io/badge/Updated-2026--12--30%2021%3A50%20UTC-2ea44f?style=flat)
 
 </div>
 
@@ -14,16 +14,16 @@ Automated hourly weather monitor powered by GitHub Actions & Python.
 
 | City | Condition | Temp | Feels Like | Humidity | Wind |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| 🇩🇪 **Berlin** | 🌦️ Light drizzle | `9°C` (48°F) | `6°C` | 80% | 19 km/h |
-| 🇫🇷 **Paris** | 🌦️ Light rain | `9°C` (49°F) | `6°C` | 92% | 23 km/h |
-| 🇬🇧 **London** | 🌦️ Patchy rain nearby | `8°C` (47°F) | `6°C` | 74% | 14 km/h |
-| 🇮🇹 **Rome** | ☀️ Sunny | `32°C` (90°F) | `37°C` | 59% | 17 km/h |
-| 🇵🇱 **Warsaw** | 🌦️ Light drizzle | `6°C` (42°F) | `3°C` | 87% | 16 km/h |
+| 🇩🇪 **Berlin** | 🌦️ Light drizzle | `7°C` (45°F) | `4°C` | 90% | 18 km/h |
+| 🇫🇷 **Paris** | 🌦️ Light drizzle | `9°C` (47°F) | `6°C` | 89% | 17 km/h |
+| 🇬🇧 **London** | ☀️ Clear | `6°C` (43°F) | `3°C` | 81% | 15 km/h |
+| 🇮🇹 **Rome** | ☁️ Cloudy | `28°C` (82°F) | `32°C` | 82% | 13 km/h |
+| 🇵🇱 **Warsaw** | ☁️ Overcast | `6°C` (43°F) | `3°C` | 79% | 17 km/h |
 
 ---
 
 <div align="center">
 
-<sub>Last updated at <code>2026-12-30 15:58 UTC</code> · Built by <a href="https://github.com/NoaArkeu">NoaArkeu</a></sub>
+<sub>Last updated at <code>2026-12-30 21:50 UTC</code> · Built by <a href="https://github.com/NoaArkeu">NoaArkeu</a></sub>
 
 </div>
